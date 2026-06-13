@@ -1,0 +1,17 @@
+# Node
+node_modules/
+dist/
+.env
+*.log
+
+# Python
+ml-service/venv/
+__pycache__/
+*.pyc
+ml-service/model/
+
+# Bundled Node runtime + build helpers (large, machine-specific)
+.tooling/
+
+# OS
+.DS_Store

@@ -1,0 +1,43 @@
+id,name,country,continent,avg_cost_per_day,recommended_days,best_months,categories,interests,trip_types,popularity,safety
+1,Bali,Indonesia,Asia,15400,7,"4,5,6,7,8,9",beach;nature,beach;relaxation;culture;adventure,solo;couple;family;friends,95,78
+2,Paris,France,Europe,50400,5,"4,5,6,9,10",city;culture,culture;food;shopping;history,couple;solo;family;friends,98,82
+3,Bangkok,Thailand,Asia,12600,6,"11,12,1,2",city;culture,food;culture;nightlife;shopping,solo;friends;couple,90,72
+4,Tokyo,Japan,Asia,42000,7,"3,4,10,11",city;culture,culture;food;technology;shopping,solo;couple;family;friends,94,92
+5,Rome,Italy,Europe,39200,5,"4,5,6,9,10",city;culture,history;culture;food;art,couple;family;solo,93,80
+6,Santorini,Greece,Europe,47600,5,"5,6,7,8,9",beach;romantic,relaxation;beach;food;romance,couple;solo,89,85
+7,Maldives,Maldives,Asia,84000,6,"11,12,1,2,3,4",beach;luxury,relaxation;beach;diving;romance,couple,88,86
+8,Dubai,UAE,Asia,56000,5,"11,12,1,2,3",city;luxury,shopping;luxury;adventure;nightlife,family;couple;friends,91,90
+9,New York,USA,North America,70000,6,"5,6,9,10,12",city;culture,shopping;culture;food;nightlife,solo;couple;friends;family,96,75
+10,Barcelona,Spain,Europe,36400,5,"5,6,7,9,10",city;beach,culture;food;beach;nightlife,friends;couple;solo,92,78
+11,Cairo,Egypt,Africa,11200,5,"10,11,12,1,2,3",city;history,history;culture;adventure,solo;friends;family,80,60
+12,Cape Town,South Africa,Africa,25200,7,"11,12,1,2,3",nature;city,nature;adventure;wildlife;beach,couple;friends;solo,85,65
+13,Queenstown,New Zealand,Oceania,44800,7,"12,1,2,6,7,8",nature;adventure,adventure;nature;hiking;skiing,friends;couple;solo,84,93
+14,Reykjavik,Iceland,Europe,58800,6,"6,7,8,1,2",nature;adventure,nature;adventure;hiking;photography,couple;solo;friends,82,95
+15,Marrakech,Morocco,Africa,14000,4,"3,4,5,10,11",city;culture,culture;food;shopping;history,couple;friends;solo,81,68
+16,Phuket,Thailand,Asia,14000,6,"11,12,1,2,3",beach;nature,beach;relaxation;nightlife;diving,couple;friends;family,87,73
+17,Singapore,Singapore,Asia,47600,4,"2,3,4,7,8",city;luxury,food;shopping;culture;technology,family;couple;solo,90,95
+18,Lisbon,Portugal,Europe,28000,5,"4,5,6,9,10",city;culture,culture;food;history;beach,couple;solo;friends,86,84
+19,Bora Bora,French Polynesia,Oceania,98000,6,"5,6,7,8,9,10",beach;luxury,relaxation;beach;diving;romance,couple,79,88
+20,Prague,Czech Republic,Europe,25200,4,"4,5,6,9,10",city;culture,history;culture;food;nightlife,friends;couple;solo,87,86
+21,Kyoto,Japan,Asia,36400,5,"3,4,10,11",culture;nature,culture;history;nature;food,couple;solo;family,85,93
+22,Cancun,Mexico,North America,33600,6,"12,1,2,3,4",beach;party,beach;relaxation;nightlife;adventure,friends;couple;family,88,67
+23,Banff,Canada,North America,39200,6,"6,7,8,12,1",nature;adventure,nature;hiking;skiing;photography,couple;family;friends,83,94
+24,Istanbul,Turkey,Asia,19600,5,"4,5,6,9,10",city;culture,history;culture;food;shopping,couple;solo;friends;family,89,74
+25,Sydney,Australia,Oceania,50400,7,"10,11,12,1,2,3",city;beach,beach;city;nature;food,family;couple;friends;solo,90,89
+26,Hanoi,Vietnam,Asia,9800,6,"10,11,12,3,4",city;culture,culture;food;history;nature,solo;friends;couple,82,76
+27,Zermatt,Switzerland,Europe,72800,6,"12,1,2,7,8",nature;adventure,skiing;hiking;nature;luxury,couple;family;friends,80,96
+28,Amsterdam,Netherlands,Europe,42000,4,"4,5,6,7,9",city;culture,culture;nightlife;art;history,friends;couple;solo,89,85
+29,Goa,India,Asia,8400,6,"11,12,1,2",beach;party,beach;relaxation;nightlife;food,friends;couple;solo,84,70
+30,Machu Picchu,Peru,South America,22400,7,"5,6,7,8,9",nature;adventure,adventure;hiking;history;nature,friends;couple;solo,86,72
+31,Lahore,Pakistan,Asia,12000,4,"10,11,12,1,2,3",city;culture,food;culture;history;shopping;nightlife,family;couple;friends;solo,92,74
+32,Karachi,Pakistan,Asia,13000,4,"11,12,1,2",city;beach,food;beach;shopping;nightlife;culture,family;friends;couple;solo,88,68
+33,Islamabad,Pakistan,Asia,14000,3,"3,4,9,10,11",city;nature,nature;food;culture;hiking,family;couple;solo;friends,86,85
+34,Murree,Pakistan,Asia,11000,3,"5,6,7,8,12,1",nature;adventure,nature;hiking;relaxation;photography,family;couple;friends,84,80
+35,Hunza Valley,Pakistan,Asia,10000,6,"4,5,6,7,8,9,10",nature;adventure,nature;hiking;adventure;photography;culture,couple;friends;family;solo,90,88
+36,Skardu,Pakistan,Asia,12000,6,"5,6,7,8,9",nature;adventure,adventure;hiking;nature;photography,friends;couple;solo,87,84
+37,Naran Kaghan,Pakistan,Asia,9000,4,"6,7,8,9",nature;adventure,nature;hiking;adventure;relaxation,family;friends;couple,85,79
+38,Swat Valley,Pakistan,Asia,9000,4,"4,5,6,7,8,9",nature;history,nature;hiking;relaxation;history,family;couple;friends,83,76
+39,Multan,Pakistan,Asia,8000,3,"11,12,1,2",city;history,history;culture;food;shopping,family;solo;friends,78,72
+40,Peshawar,Pakistan,Asia,7500,3,"10,11,12,2,3",city;history,history;culture;food;shopping,family;solo;friends,76,66
+41,Gwadar,Pakistan,Asia,10000,4,"11,12,1,2",beach;nature,beach;relaxation;nature;photography,couple;friends;family,72,70
+42,Fairy Meadows,Pakistan,Asia,11000,5,"6,7,8,9",nature;adventure,hiking;nature;adventure;photography,friends;couple;solo,84,82
